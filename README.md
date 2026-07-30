@@ -279,6 +279,17 @@ force-app/main/default/
 └── tabs/                              # 5 tabs
 ```
 
+## Screenshots
+
+Captured from a live org at a 1200px viewport.
+
+| | |
+|---|---|
+| ![Huddle Home](docs/screenshots/01-home.png) | ![Change Log](docs/screenshots/02-change-log.png) |
+| **Huddle Home.** The briefing sheet. Open decisions aging past a week lead the page, because that is the region a manager acts on. | **Change Log.** Every write Huddle made, with scope filters, search, sorting and paging. |
+| ![Strategy Logs](docs/screenshots/03-strategy-logs.png) | ![Open Decisions](docs/screenshots/04-open-decisions.png) |
+| **Strategy Logs.** All Strategy Logs, the tab default. | **Open Decisions.** All Decisions, with day count and urgency. |
+
 ## License
 
 See [LICENSE](LICENSE).
